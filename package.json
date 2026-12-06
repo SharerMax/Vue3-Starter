@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": "^24.13.1",
+    "node": "^26.14.0",
     "pnpm": "^11.5.0"
   },
   "scripts": {
@@ -21,7 +21,7 @@
   "devDependencies": {
     "@antfu/eslint-config": "^9.5.1",
     "@tsconfig/node24": "^24.0.6",
-    "@types/node": "^24.19.4",
+    "@types/node": "^26.6.11",
     "@unocss/transformer-variant-group": "^66.13.1",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
