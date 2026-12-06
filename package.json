@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/node26": "^26.0.0",
     "@types/node": "^26.6.11",
     "@unocss/transformer-variant-group": "^66.13.1",
     "@vitejs/plugin-vue": "^6.1.1",
