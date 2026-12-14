@@ -16,21 +16,21 @@
     "@unocss/reset": "^66.14.0",
     "vite-plugin-pages": "^0.33.3",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@tsconfig/node26": "^26.0.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@unocss/transformer-variant-group": "^66.14.0",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
     "browserslist": "^4.29.6",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "lightningcss": "^1.33.0",
     "typescript": "^7.0.2",
     "unocss": "^66.14.0",
-    "vite": "^8.4.1",
+    "vite": "^8.4.3",
     "vue-tsc": "^3.4.1"
   },
   "pnpm": {
